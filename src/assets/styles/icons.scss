@@ -1,0 +1,47 @@
+.icon {
+  width: 30px;
+  height: 30px;
+  position: relative;
+  display: inline-block;
+}
+.icon-sm {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  display: inline-block;
+}
+.icon-lg {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  display: inline-block;
+}
+.icon-md {
+  width: 60px;
+  height: 60px;
+  position: relative;
+  display: inline-block;
+}
+
+.icon,
+.icon-lg,
+.icon-md {
+  &:before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: center;
+    left: 0;
+    top: 0;
+    background-size: contain;
+  }
+}
+
+
+.speaker {
+  &:before {
+    background-image: url(../img/icons/speaker.svg);
+  }
+}
