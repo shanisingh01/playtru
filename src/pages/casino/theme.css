@@ -1,0 +1,13 @@
+:root {
+    --theme1-bg: #f1c40f;
+    --theme1-bg90: #f1c40f;
+    --theme2-bg: black;
+    --theme2-bg70: black;
+    --theme2-bg85: black;
+    --primary-color: #fff;
+    --secondary-color: #fff;
+}
+
+.logo-login {
+    max-height: 250px !important;
+}
